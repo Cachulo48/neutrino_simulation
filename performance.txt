@@ -1,0 +1,1 @@
+Promedio de tiempo entre cada evento: .002 segundos
