@@ -1,0 +1,2 @@
+Timestamp: 2025-09-23 21:08:30 > 0006.txt
+echo Neutrinos detectados: 3
