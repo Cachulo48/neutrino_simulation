@@ -1,0 +1,2000 @@
+Timestamp: 2025-09-23 21:08:30 > 0001.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0002.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0003.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0004.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0005.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0006.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0007.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0008.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0009.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0010.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0011.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0012.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0013.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0014.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0015.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0016.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0017.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0018.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0019.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0020.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0021.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0022.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0023.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0024.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0025.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0026.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0027.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0028.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0029.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0030.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0031.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0032.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0033.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0034.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0035.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0036.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0037.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0038.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0039.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0040.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0041.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0042.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0043.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0044.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:30 > 0045.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0046.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0047.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0048.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0049.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0050.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0051.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0052.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0053.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0054.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0055.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0056.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0057.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0058.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0059.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0060.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0061.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0062.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0063.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0064.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0065.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0066.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0067.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0068.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:30 > 0069.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0070.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0071.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0072.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0073.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0074.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0075.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0076.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0077.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0078.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0079.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0080.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:30 > 0081.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0082.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:30 > 0083.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0084.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0085.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:30 > 0086.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0087.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0088.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0089.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:30 > 0090.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0091.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0092.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0093.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0094.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0095.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0096.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0097.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:30 > 0098.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0099.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0100.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0101.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0102.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0103.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0104.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:30 > 0105.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0106.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0107.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0108.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0109.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0110.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0111.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:30 > 0112.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0113.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0114.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0115.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0116.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0117.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0118.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0119.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:30 > 0120.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0121.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0122.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0123.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0124.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0125.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0126.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0127.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0128.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0129.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0130.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0131.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0132.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0133.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:30 > 0134.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0135.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0136.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0137.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0138.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0139.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0140.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0141.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:30 > 0142.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0143.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0144.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0145.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0146.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0147.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:30 > 0148.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0149.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0150.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0151.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:30 > 0152.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0153.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:30 > 0154.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0155.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0156.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0157.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0158.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0159.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0160.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0161.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0162.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0163.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0164.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0165.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0166.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0167.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0168.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0169.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0170.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0171.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0172.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0173.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0174.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0175.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0176.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0177.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0178.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0179.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0180.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0181.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0182.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0183.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0184.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0185.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0186.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0187.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0188.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0189.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0190.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0191.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0192.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0193.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0194.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0195.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0196.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0197.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0198.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0199.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0200.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0201.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:30 > 0202.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0203.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0204.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0205.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0206.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0207.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0208.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0209.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0210.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0211.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0212.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0213.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0214.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0215.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0216.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0217.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0218.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0219.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0220.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0221.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0222.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0223.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0224.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0225.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0226.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0227.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0228.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0229.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0230.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0231.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0232.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0233.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0234.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0235.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0236.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0237.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0238.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0239.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0240.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0241.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0242.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0243.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0244.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0245.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0246.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0247.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0248.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0249.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0250.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0251.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0252.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0253.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0254.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0255.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0256.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0257.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0258.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0259.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0260.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0261.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0262.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0263.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0264.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0265.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0266.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0267.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0268.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:30 > 0269.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0270.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0271.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0272.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0273.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0274.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0275.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0276.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0277.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0278.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0279.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0280.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:30 > 0281.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0282.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0283.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0284.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0285.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0286.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0287.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0288.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0289.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0290.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0291.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0292.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0293.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0294.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:30 > 0295.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0296.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0297.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:30 > 0298.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0299.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0300.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0301.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:30 > 0302.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0303.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0304.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0305.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0306.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0307.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0308.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0309.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0310.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0311.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0312.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0313.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0314.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0315.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0316.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0317.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0318.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0319.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0320.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0321.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0322.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0323.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0324.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0325.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0326.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0327.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0328.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0329.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0330.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0331.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0332.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0333.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0334.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0335.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0336.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0337.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0338.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:30 > 0339.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0340.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0341.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0342.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:30 > 0343.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0344.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:30 > 0345.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0346.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0347.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0348.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0349.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:30 > 0350.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0351.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0352.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0353.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:30 > 0354.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:30 > 0355.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:30 > 0356.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:30 > 0357.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:30 > 0358.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:30 > 0359.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:30 > 0360.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0361.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0362.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0363.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0364.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0365.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0366.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0367.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0368.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0369.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0370.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0371.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0372.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0373.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0374.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0375.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0376.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0377.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0378.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0379.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0380.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0381.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0382.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0383.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0384.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0385.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0386.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0387.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0388.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0389.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0390.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0391.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0392.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0393.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0394.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0395.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0396.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0397.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0398.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0399.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0400.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0401.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0402.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0403.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0404.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0405.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0406.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0407.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0408.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0409.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0410.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0411.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0412.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0413.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0414.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0415.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0416.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0417.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0418.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0419.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0420.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0421.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0422.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0423.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0424.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0425.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0426.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0427.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0428.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0429.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0430.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0431.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0432.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0433.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0434.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0435.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0436.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0437.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0438.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0439.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0440.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0441.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0442.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0443.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0444.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0445.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0446.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0447.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0448.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0449.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0450.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0451.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0452.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0453.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0454.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0455.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0456.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0457.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0458.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0459.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0460.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0461.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0462.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0463.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0464.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0465.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0466.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0467.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0468.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0469.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0470.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0471.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0472.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0473.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0474.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0475.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0476.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0477.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0478.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0479.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0480.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0481.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0482.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0483.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0484.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0485.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0486.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0487.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0488.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0489.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0490.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0491.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0492.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0493.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0494.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0495.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0496.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0497.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0498.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0499.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0500.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0501.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0502.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0503.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0504.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0505.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0506.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0507.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0508.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0509.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0510.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0511.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0512.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0513.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0514.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0515.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0516.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0517.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0518.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0519.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0520.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0521.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0522.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0523.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0524.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0525.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0526.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0527.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0528.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0529.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0530.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0531.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0532.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0533.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0534.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0535.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0536.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0537.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0538.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0539.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0540.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0541.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0542.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0543.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0544.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0545.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0546.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0547.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0548.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0549.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0550.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0551.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0552.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0553.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0554.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0555.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0556.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0557.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0558.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0559.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0560.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0561.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0562.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0563.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0564.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0565.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0566.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0567.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0568.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0569.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0570.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0571.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0572.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0573.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0574.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0575.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0576.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0577.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0578.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0579.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0580.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0581.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0582.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0583.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0584.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0585.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0586.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0587.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0588.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0589.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0590.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0591.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0592.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0593.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0594.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0595.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0596.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0597.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0598.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0599.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0600.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0601.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0602.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0603.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0604.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0605.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0606.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0607.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0608.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0609.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0610.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0611.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0612.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0613.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0614.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0615.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0616.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0617.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0618.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0619.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0620.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0621.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0622.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0623.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0624.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0625.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0626.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0627.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0628.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0629.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0630.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0631.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0632.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0633.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0634.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0635.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0636.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0637.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0638.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0639.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0640.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0641.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0642.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0643.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0644.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0645.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0646.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0647.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0648.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0649.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0650.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0651.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0652.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0653.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0654.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0655.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0656.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0657.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0658.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0659.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0660.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0661.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0662.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0663.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0664.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0665.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0666.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0667.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0668.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0669.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0670.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0671.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0672.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0673.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0674.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0675.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0676.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0677.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0678.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0679.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0680.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0681.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0682.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0683.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0684.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0685.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0686.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0687.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0688.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0689.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0690.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0691.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0692.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0693.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0694.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0695.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0696.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0697.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0698.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0699.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0700.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0701.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0702.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0703.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0704.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0705.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0706.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0707.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0708.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0709.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0710.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0711.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0712.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0713.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0714.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0715.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0716.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0717.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0718.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0719.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0720.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0721.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0722.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0723.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0724.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0725.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0726.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0727.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0728.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0729.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0730.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0731.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0732.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0733.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0734.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0735.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0736.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0737.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0738.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0739.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0740.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0741.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0742.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0743.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0744.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0745.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0746.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0747.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0748.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0749.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0750.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0751.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0752.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0753.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0754.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0755.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0756.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0757.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0758.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0759.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0760.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0761.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0762.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0763.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0764.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0765.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0766.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0767.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0768.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0769.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0770.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0771.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0772.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0773.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0774.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0775.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0776.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0777.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0778.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0779.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0780.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0781.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0782.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0783.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0784.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0785.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0786.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0787.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0788.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0789.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0790.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0791.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0792.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0793.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0794.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0795.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0796.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0797.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0798.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0799.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0800.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0801.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0802.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0803.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0804.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0805.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0806.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0807.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0808.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0809.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0810.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:31 > 0811.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0812.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0813.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0814.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0815.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0816.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0817.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0818.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0819.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0820.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0821.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0822.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0823.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0824.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0825.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:31 > 0826.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0827.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0828.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0829.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0830.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:31 > 0831.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:31 > 0832.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0833.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0834.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:31 > 0835.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0836.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:31 > 0837.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0838.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:31 > 0839.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0840.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:31 > 0841.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:31 > 0842.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:31 > 0843.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:31 > 0844.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:32 > 0845.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:32 > 0846.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:32 > 0847.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:32 > 0848.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:32 > 0849.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:32 > 0850.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:32 > 0851.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:32 > 0852.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:32 > 0853.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:32 > 0854.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:32 > 0855.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:32 > 0856.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:32 > 0857.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:32 > 0858.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:32 > 0859.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:32 > 0860.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:32 > 0861.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:32 > 0862.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:32 > 0863.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:32 > 0864.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:32 > 0865.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:32 > 0866.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:32 > 0867.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:32 > 0868.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:32 > 0869.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:32 > 0870.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:32 > 0871.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:32 > 0872.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:32 > 0873.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:32 > 0874.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:32 > 0875.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:32 > 0876.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:32 > 0877.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:32 > 0878.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:32 > 0879.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:32 > 0880.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:32 > 0881.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:32 > 0882.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:32 > 0883.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:32 > 0884.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:32 > 0885.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:32 > 0886.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:32 > 0887.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:32 > 0888.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:32 > 0889.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:32 > 0890.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:32 > 0891.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:32 > 0892.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:32 > 0893.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:32 > 0894.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:32 > 0895.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:32 > 0896.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:32 > 0897.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:32 > 0898.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:32 > 0899.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:32 > 0900.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:32 > 0901.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:32 > 0902.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:32 > 0903.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:32 > 0904.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:32 > 0905.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:32 > 0906.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:32 > 0907.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:32 > 0908.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:32 > 0909.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:32 > 0910.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:32 > 0911.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:32 > 0912.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:32 > 0913.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:32 > 0914.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:32 > 0915.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:32 > 0916.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:32 > 0917.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:32 > 0918.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:32 > 0919.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:32 > 0920.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:32 > 0921.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:32 > 0922.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:32 > 0923.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:32 > 0924.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:32 > 0925.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:32 > 0926.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:32 > 0927.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:32 > 0928.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:32 > 0929.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:32 > 0930.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:32 > 0931.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:32 > 0932.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:32 > 0933.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:32 > 0934.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:32 > 0935.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:32 > 0936.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:32 > 0937.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:32 > 0938.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:32 > 0939.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:32 > 0940.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:32 > 0941.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:32 > 0942.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:32 > 0943.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:32 > 0944.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:32 > 0945.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:32 > 0946.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:32 > 0947.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:32 > 0948.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:32 > 0949.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:32 > 0950.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:32 > 0951.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:32 > 0952.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:32 > 0953.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:32 > 0954.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:32 > 0955.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:32 > 0956.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:32 > 0957.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:32 > 0958.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:32 > 0959.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:32 > 0960.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:32 > 0961.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:32 > 0962.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:32 > 0963.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:32 > 0964.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:32 > 0965.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:32 > 0966.txt
+echo Neutrinos detectados: 2
+Timestamp: 2025-09-23 21:08:32 > 0967.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:32 > 0968.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:32 > 0969.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:32 > 0970.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:32 > 0971.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:32 > 0972.txt
+echo Neutrinos detectados: 8
+Timestamp: 2025-09-23 21:08:32 > 0973.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:32 > 0974.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:32 > 0975.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:32 > 0976.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:32 > 0977.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:32 > 0978.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:32 > 0979.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:32 > 0980.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:32 > 0981.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:32 > 0982.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:32 > 0983.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:32 > 0984.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:32 > 0985.txt
+echo Neutrinos detectados: 4
+Timestamp: 2025-09-23 21:08:32 > 0986.txt
+echo Neutrinos detectados: 0
+Timestamp: 2025-09-23 21:08:32 > 0987.txt
+echo Neutrinos detectados: 3
+Timestamp: 2025-09-23 21:08:32 > 0988.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:32 > 0989.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:32 > 0990.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:32 > 0991.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:32 > 0992.txt
+echo Neutrinos detectados: 7
+Timestamp: 2025-09-23 21:08:32 > 0993.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:32 > 0994.txt
+echo Neutrinos detectados: 10
+Timestamp: 2025-09-23 21:08:32 > 0995.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:32 > 0996.txt
+echo Neutrinos detectados: 9
+Timestamp: 2025-09-23 21:08:32 > 0997.txt
+echo Neutrinos detectados: 1
+Timestamp: 2025-09-23 21:08:32 > 0998.txt
+echo Neutrinos detectados: 6
+Timestamp: 2025-09-23 21:08:32 > 0999.txt
+echo Neutrinos detectados: 5
+Timestamp: 2025-09-23 21:08:32 > 1000.txt
+echo Neutrinos detectados: 1
